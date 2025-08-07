@@ -1,0 +1,21 @@
+{
+    "fotos": [
+      {   "id": 1, 
+          "legenda": "Banco da Resenha", 
+          "imagem": "https://i.postimg.cc/Jn5GXsv8/IMG-20250731-WA0004-1.jpg", 
+          "data": "31/07/2025" 
+      },
+      { 
+          "id": 2, 
+          "legenda": "lugar de descanso",
+          "imagem": "https://i.postimg.cc/NMB0QgMz/IMG-20250731-WA0005.jpg", 
+          "data": "31/07/2025" 
+      },
+      { 
+          "id": 3, 
+          "legenda": "local de conversa depois do almoço",
+          "imagem": "https://i.postimg.cc/1RWzZ1Zv/IMG-20250731-WA0006.jpg", 
+          "data": "31/07/2025" 
+      }
+    ]
+  }
